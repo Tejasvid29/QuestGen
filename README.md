@@ -13,6 +13,8 @@ CS 180 research project, San Jose State University, Fall 2026. Small-scale by de
 | `generate_seed_corpus.py` | Week 1: builds the seed corpus from RACE-high |
 | `generate.py` | Week 3: baseline generation pipeline (zero-shot vs few-shot) |
 | `week4_metrics_rubric.md` | Week 4: automatic metrics for QG, their limits, and the human quality rubric |
+| `evaluate.py` | Week 5: scores generations (BLEU-4, ROUGE-L, BERTScore, copy, QA answerability) |
+| `week5_results.md` | Week 5: baseline results table and discussion |
 
 Data files (`seed_corpus.json1`) are not tracked: RACE is for non-commercial research use only, and the corpus is fully reproducible from the script.
 
@@ -25,7 +27,7 @@ python generate_seed_corpus.py     # writes seed_corpus.json1
 export GROQ_API_KEY=...            # free key from console.groq.com
 ```
 
-`generate.py` uses only the Python standard library.
+`generate.py` uses only the Python standard library. `evaluate.py` also needs `pip install nltk bert-score` (pulls torch; first run downloads roberta-large, ~1.4 GB).
 
 ## Progress
 
@@ -73,6 +75,15 @@ python generate.py test     # offline self-check
 `week4_metrics_rubric.md` covers:
 - **Metrics:** BLEU, ROUGE, METEOR, BERTScore, perplexity and QA-based evaluation, with their known limits for question generation.
 - **Rubric:** a 1–3 human quality rubric (answerability, relevance, grammaticality, non-triviality), mapped to the Week 2 codes.
+
+### Week 5: Evaluation
+```bash
+python evaluate.py          # writes scores.jsonl + qa_answers.jsonl, prints the results table
+python evaluate.py test     # offline self-check
+```
+**Scope limitation:** the syllabus calls for the full seed corpus (~7,050 passages), but we can't run that with our limited resources (Groq free tier, about 56k calls for 4 models × 2 conditions). Week 5 runs on the same 20-passage sample as Week 3; the code scales by raising `PER_GRADE` in `generate.py`.
+
+Results and discussion in `week5_results.md`. Headline: the reference metrics (BLEU/ROUGE-L/BERTScore) score the models and RACE's own gold questions at the same level, so they can't rank models or prompts. The QA check does separate them: the answerer agrees with the key 93–99% for gpt-oss/qwen but 47% for allam.
 
 ## References
 - Lai et al. 2017, *RACE: Large-scale ReAding Comprehension Dataset From Examinations*. arXiv:1704.04683

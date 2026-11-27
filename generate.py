@@ -72,8 +72,8 @@ def build_messages(passage, shots):
     return msgs
 
 
-def call(model, messages):
-    body = {"model": model, "messages": messages, "temperature": TEMPERATURE, "seed": SEED,
+def call(model, messages, temperature=TEMPERATURE):
+    body = {"model": model, "messages": messages, "temperature": temperature, "seed": SEED,
             "response_format": {"type": "json_object"}, **MODELS[model]}
     req = urllib.request.Request(API_URL, data=json.dumps(body).encode(), headers={
         "Authorization": f"Bearer {os.environ['GROQ_API_KEY']}", "Content-Type": "application/json",

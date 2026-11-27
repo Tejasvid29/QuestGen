@@ -14,3 +14,7 @@ env/
 
 # macOS
 .DS_Store
+
+# Derived from RACE text (non-commercial license); regenerate with: python evaluate.py
+scores.jsonl
+qa_answers.jsonl
