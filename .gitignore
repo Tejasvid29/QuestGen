@@ -18,3 +18,15 @@ env/
 # Derived from RACE text (non-commercial license); regenerate with: python evaluate.py
 scores.jsonl
 qa_answers.jsonl
+
+# Week 10: packet shows RACE passages; ratings/key are rater data
+week10/rater_packet.md
+week10/rater_packet.pdf
+
+# Weeks 6-13 run logs
+runs/*.log
+runs/*.done
+.env
+
+# RACE-derived caches (gold items); regenerate with ./run_weeks6to13.sh
+runs/

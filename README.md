@@ -16,6 +16,12 @@ CS 180 research project, San Jose State University, Fall 2026. Small-scale by de
 | `evaluate.py` | Week 5: scores generations (BLEU-4, ROUGE-L, BERTScore, copy, QA answerability) |
 | `week5_results.md` | Week 5: baseline results table and discussion |
 
+| `qg.py` | Weeks 6-13: shared helpers (sample, cached LLM calls, answerer, item parsing) |
+| `week6.py` ... `week9.py`, `week11.py` ... `week13.py` | Weeks 6-13 code (CoT, Bloom control, distractors, evaluation harness, open-ended comparison, failure taxonomy, dataset) |
+| `week10.py`, `week10_prereg.md` | Week 10 human validation (sample, packet, analysis, pre-registered rule) |
+| `weeks6-13_results.md` | Weeks 6-13 results and what is still pending |
+| `run_weeks6to13.sh` | runs Weeks 6-13 in order; resumable |
+
 Data files (`seed_corpus.json1`) are not tracked: RACE is for non-commercial research use only, and the corpus is fully reproducible from the script.
 
 ## Setup
@@ -84,6 +90,33 @@ python evaluate.py test     # offline self-check
 **Scope limitation:** the syllabus calls for the full seed corpus (~7,050 passages), but we can't run that with our limited resources (Groq free tier, about 56k calls for 4 models × 2 conditions). Week 5 runs on the same 20-passage sample as Week 3; the code scales by raising `PER_GRADE` in `generate.py`.
 
 Results and discussion in `week5_results.md`. Headline: the reference metrics (BLEU/ROUGE-L/BERTScore) score the models and RACE's own gold questions at the same level, so they can't rank models or prompts. The QA check does separate them: the answerer agrees with the key 93–99% for gpt-oss/qwen but 47% for allam.
+
+### Weeks 6-14
+Code and results for every week through 14 are in place and tested offline (`python week13.py test`); they run on the 10 Week 10 passages with 3 generators. Findings: `weeks6-13_results.md`. Calls are cached in `runs/`, so `./run_weeks6to13.sh` can be rerun after a rate-limit stop without repeating work.
+
+| Week | Does | Entry point |
+|---|---|---|
+| 6 | CoT (concept + objective first) vs baseline | `python week6.py run && python week6.py compare` |
+| 7 | Bloom-tier control, requested vs produced level | `python week7.py run && python week7.py report` |
+| 8 | Distractor strategies + plausibility checks | `python week8.py run && python week8.py report` |
+| 9 | Structural checks; LLM judge with position, self-preference and verbosity probes (`week9_judge_spec.md`) | `python week9.py structural|judge|attach` |
+| 10 | Human validation (needs the rater) | `python week10.py sample|reveal|analyze` |
+| 11 | Unconditioned generation + comparison design (`week11_design.md`) | `python week11.py run && python week11.py compare` |
+| 12 | Six-mode failure taxonomy per model per condition | `python week12.py run && python week12.py report` |
+| 13 | Dataset (`dataset/`), datasheet, test cases (`week13_testcases.md`) | `python week13.py build|test` |
+| 14 | Paper outline, claims, figure list | `week14_paper_outline.md` |
+
+Not done: Week 10's human ratings (only the rater can supply them), so no automatic or judge signal is validated yet, and Week 15 (the paper).
+
+## Deploying on the SJSU lab server
+1. `git clone` the repo, then `python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt`. Weeks 6-13 need only the standard library; the packages are for the corpus build and the Week 5 metrics.
+2. Rebuild the corpus (RACE is not redistributed): `python generate_seed_corpus.py` -> `seed_corpus.json1`.
+3. Point the code at the server's OpenAI-compatible API (vLLM, Ollama, ...): copy `.env.example` to `.env` and set `QG_API_URL` and `QG_API_KEY`. Without them it uses Groq (`GROQ_API_KEY`).
+4. Set the models the server has: `MODELS` in `generate.py` (model name -> extra request params, e.g. `{}`; `reasoning_effort` is Groq/gpt-oss specific) and the role lists in `qg.py` (`GEN_MODELS`, `ANSWERER`, `WEAK`, `VERIFIERS`, `CLASSIFIERS`, `JUDGES`).
+5. `python qg.py check` confirms the endpoint, the data files and one call per model. `python week13.py test` runs all offline self-checks.
+6. `./run_weeks6to13.sh`. A self-hosted server has no daily token cap, so the full run is minutes to hours, and `PER_GRADE` in `generate.py` can be raised to scale Week 3/5 past 20 passages.
+
+Caches in `runs/` are keyed by model name; switching models re-runs only the calls those models answer. `week10/` holds the human-rating files; keep `key.csv` away from the rater.
 
 ## References
 - Lai et al. 2017, *RACE: Large-scale ReAding Comprehension Dataset From Examinations*. arXiv:1704.04683

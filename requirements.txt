@@ -1,0 +1,6 @@
+# Weeks 6-13 and generate.py use only the standard library. Everything below is for the Week 1 corpus build and Week 5 metrics.
+datasets>=4
+textstat
+pandas
+nltk
+bert-score   # pulls torch; first run downloads roberta-large (~1.4 GB)

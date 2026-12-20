@@ -14,7 +14,8 @@ PER_GRADE = 5          # 5 passages x grades 9-12 = 20 passages
 N_SHOTS = 2
 TEMPERATURE = 0.7
 PROMPT_VERSION = "v1"
-API_URL = "https://api.groq.com/openai/v1/chat/completions"
+# Any OpenAI-compatible chat endpoint works (Groq by default; set QG_API_URL for the lab server, e.g. http://host:8000/v1/chat/completions).
+API_URL = os.environ.get("QG_API_URL", "https://api.groq.com/openai/v1/chat/completions")
 
 # Extra request params per model. gpt-oss can't turn reasoning off, so it runs at the lowest level;
 # qwen's reasoning is off by default; allam has no reasoning option and a 4k context window.
@@ -76,7 +77,7 @@ def call(model, messages, temperature=TEMPERATURE):
     body = {"model": model, "messages": messages, "temperature": temperature, "seed": SEED,
             "response_format": {"type": "json_object"}, **MODELS[model]}
     req = urllib.request.Request(API_URL, data=json.dumps(body).encode(), headers={
-        "Authorization": f"Bearer {os.environ['GROQ_API_KEY']}", "Content-Type": "application/json",
+        "Authorization": f"Bearer {os.environ.get('QG_API_KEY') or os.environ['GROQ_API_KEY']}", "Content-Type": "application/json",
         "User-Agent": "questgen/0.1"})
     while True:
         try:
