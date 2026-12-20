@@ -1,0 +1,12 @@
+stage,gpt-oss-120b,gpt-oss-20b,qwen3.8-27b,allam-2-7b
+answers,156522,127335,195219,0
+week11_gen,5284,4704,5035,0
+week11_topic,6024,0,0,0
+week12_objective,0,0,29895,0
+week3_generation,63786,58033,62039,60056
+week6_cot,11847,10157,12343,0
+week7_classify,64659,43454,61518,0
+week7_gen,23115,20628,22169,0
+week8_gen,21156,19141,17863,0
+week8_judge,3636,0,12490,0
+week9_judge,51251,46208,50091,0

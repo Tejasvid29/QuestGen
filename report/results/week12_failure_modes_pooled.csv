@@ -1,0 +1,4 @@
+condition,items,unanswerable,factually_wrong,answer_leakage,trivially_guessable,off_objective,source_absent,clean
+zero_shot,119,2,1,0,55,2,0,61
+cot,120,7,2,0,52,5,0,62
+uncond,114,0,0,1,37,8,98,10

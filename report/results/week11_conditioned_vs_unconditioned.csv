@@ -1,0 +1,7 @@
+model,condition,items,coverage,supported by passage,source-absent,closed-book acc,disputed,redundancy,overlap w/ conditioned
+gpt-oss-120b,zero_shot,39,69%,100%,0%,82%,-,0.05,nan
+gpt-oss-120b,uncond,38,44%,13%,87%,92%,3%,0.09,0.11
+gpt-oss-20b,zero_shot,40,63%,92%,0%,72%,-,0.04,nan
+gpt-oss-20b,uncond,40,40%,15%,82%,92%,5%,0.09,0.12
+qwen3.8-27b,zero_shot,40,69%,100%,0%,85%,-,0.05,nan
+qwen3.8-27b,uncond,36,43%,19%,81%,89%,11%,0.10,0.11

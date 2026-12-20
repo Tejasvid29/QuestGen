@@ -1,0 +1,10 @@
+source,condition,items,roundtrip,no_correct,leakage,collision,length_cue,closed_book
+allam-2-7b,few_shot,2,50%,50%,0%,0%,0%,0%
+allam-2-7b,zero_shot,1,0%,0%,0%,0%,0%,0%
+gpt-oss-120b,few_shot,3,100%,0%,0%,0%,33%,67%
+gpt-oss-120b,zero_shot,39,100%,0%,0%,0%,23%,74%
+gpt-oss-20b,few_shot,2,100%,0%,0%,0%,0%,100%
+gpt-oss-20b,zero_shot,40,90%,5%,0%,0%,18%,75%
+qwen3.8-27b,few_shot,3,100%,0%,0%,0%,0%,67%
+qwen3.8-27b,zero_shot,40,100%,0%,0%,2%,10%,88%
+gold (RACE),-,37,92%,0%,0%,0%,8%,73%

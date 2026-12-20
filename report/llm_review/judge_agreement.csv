@@ -1,0 +1,4 @@
+judge_a,judge_b,spearman
+gpt-oss-120b,gpt-oss-20b,0.37
+gpt-oss-120b,qwen3.8-27b,0.36
+gpt-oss-20b,qwen3.8-27b,0.24

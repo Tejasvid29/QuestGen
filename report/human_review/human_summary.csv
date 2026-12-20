@@ -1,0 +1,7 @@
+group,items,grammaticality,answerability,relevance,composite,acceptable_pct,own_answer_matches_key_pct
+gold,20,2.65,2.35,2.65,2.55,70,95
+generated,20,2.6,2.8,2.5,2.63,90,95
+generated: allam-2-7b,3,2.0,1.67,2.33,2.0,33,67
+generated: gpt-oss-120b,6,2.5,3.0,2.33,2.61,100,100
+generated: gpt-oss-20b,5,2.8,3.0,2.8,2.87,100,100
+generated: qwen3.8-27b,6,2.83,3.0,2.5,2.78,100,100

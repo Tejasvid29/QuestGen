@@ -1,0 +1,10 @@
+criterion,score,items
+grammaticality,1,2
+grammaticality,2,11
+grammaticality,3,27
+answerability,1,5
+answerability,2,7
+answerability,3,28
+relevance,1,0
+relevance,2,17
+relevance,3,23

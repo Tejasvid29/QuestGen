@@ -1,0 +1,10 @@
+model,condition,items,unanswerable,factually wrong,answer leakage,trivially guessable,off objective,source absent,any
+gpt-oss-120b,zero_shot,39,0 (0%),0 (0%),0 (0%),18 (46%),0 (0%),n/a,46%
+gpt-oss-120b,cot,40,0 (0%),1 (2%),0 (0%),16 (40%),0 (0%),n/a,40%
+gpt-oss-120b,uncond,38,n/a,0 (0%),0 (0%),13 (34%),2 (5%),33 (87%),92%
+gpt-oss-20b,zero_shot,40,2 (5%),1 (2%),0 (0%),19 (48%),2 (5%),n/a,55%
+gpt-oss-20b,cot,40,3 (8%),0 (0%),0 (0%),20 (50%),1 (2%),n/a,52%
+gpt-oss-20b,uncond,40,n/a,0 (0%),1 (2%),11 (28%),2 (5%),33 (82%),88%
+qwen3.8-27b,zero_shot,40,0 (0%),0 (0%),0 (0%),18 (45%),0 (0%),n/a,45%
+qwen3.8-27b,cot,40,4 (10%),1 (2%),0 (0%),16 (40%),4 (10%),n/a,52%
+qwen3.8-27b,uncond,36,n/a,0 (0%),0 (0%),13 (36%),4 (11%),32 (89%),94%

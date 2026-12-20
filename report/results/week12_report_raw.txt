@@ -1,0 +1,36 @@
+Share of items with each failure mode (n/a = mode not defined for the condition)
+
+| model | condition | items | unanswerable | factually wrong | answer leakage | trivially guessable | off objective | source absent | any |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| gpt-oss-120b | zero_shot | 39 | 0 (0%) | 0 (0%) | 0 (0%) | 18 (46%) | 0 (0%) | n/a | 46% |
+| gpt-oss-120b | cot | 40 | 0 (0%) | 1 (2%) | 0 (0%) | 16 (40%) | 0 (0%) | n/a | 40% |
+| gpt-oss-120b | uncond | 38 | n/a | 0 (0%) | 0 (0%) | 13 (34%) | 2 (5%) | 33 (87%) | 92% |
+| gpt-oss-20b | zero_shot | 40 | 2 (5%) | 1 (2%) | 0 (0%) | 19 (48%) | 2 (5%) | n/a | 55% |
+| gpt-oss-20b | cot | 40 | 3 (8%) | 0 (0%) | 0 (0%) | 20 (50%) | 1 (2%) | n/a | 52% |
+| gpt-oss-20b | uncond | 40 | n/a | 0 (0%) | 1 (2%) | 11 (28%) | 2 (5%) | 33 (82%) | 88% |
+| qwen3.8-27b | zero_shot | 40 | 0 (0%) | 0 (0%) | 0 (0%) | 18 (45%) | 0 (0%) | n/a | 45% |
+| qwen3.8-27b | cot | 40 | 4 (10%) | 1 (2%) | 0 (0%) | 16 (40%) | 4 (10%) | n/a | 52% |
+| qwen3.8-27b | uncond | 36 | n/a | 0 (0%) | 0 (0%) | 13 (36%) | 4 (11%) | 32 (89%) | 94% |
+
+Pooled over models:
+  zero_shot  n=119  unanswerable=2  factually_wrong=1  answer_leakage=0  trivially_guessable=55  off_objective=2  source_absent=0  clean=61
+  cot        n=120  unanswerable=7  factually_wrong=2  answer_leakage=0  trivially_guessable=52  off_objective=5  source_absent=0  clean=62
+  uncond     n=114  unanswerable=0  factually_wrong=0  answer_leakage=1  trivially_guessable=37  off_objective=8  source_absent=98  clean=10
+
+Examples
+
+- unconditioned, source-absent but NOT disputed (valid content the passage never mentions): 98 items
+    [gpt-oss-120b/uncond] Which policy change was introduced by the Chinese Ministry of Education to address concerns about English proficiency among students?  -> key: Extending the compulsory English learning period to nine years
+    [gpt-oss-120b/uncond] Which type of fossil evidence is most directly used to determine the skin texture and possible coloration of a dinosaur?  -> key: Skin impressions
+
+- unconditioned, disputed by both other models (possible invented fact or ambiguous key): 0 items
+
+- conditioned, unanswerable or key contradicted by the passage: 12 items
+    [gpt-oss-20b/zero_shot] According to the passage, why has China's English proficiency ranking declined in 2015?  -> key: A shift to exam-based education
+    [gpt-oss-20b/zero_shot] According to the passage, poetry helps us experience strong connections to:  -> key: Politics
+
+- conditioned, trivially guessable without the passage: 107 items
+    [gpt-oss-20b/zero_shot] According to the passage, what is a major challenge in depicting dinosaurs for movies and museums?  -> key: Artists often have only half a skeleton
+    [gpt-oss-20b/zero_shot] What recent discovery has led scientists to believe more dinosaurs had feathers?  -> key: The finding of a feathered plant-eating species in Russia
+
+Median relevance rating (3 = central): {'zero_shot': 3, 'cot': 3, 'uncond': 3}

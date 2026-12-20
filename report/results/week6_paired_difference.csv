@@ -1,0 +1,4 @@
+metric,cot_minus_zero_shot,ci_low,ci_high
+qa_correct,-0.008,-0.075,+0.034
+copy,+0.002,-0.028,+0.031
+rouge_l,-0.025,-0.053,+0.002

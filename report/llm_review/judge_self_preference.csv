@@ -1,0 +1,4 @@
+judge,own_minus_other_leniency,ci_low,ci_high,own_items
+gpt-oss-120b,-0.008,-0.023,+0.008,42
+gpt-oss-20b,+0.031,+0.003,+0.065,42
+qwen3.8-27b,+0.028,+0.005,+0.056,43

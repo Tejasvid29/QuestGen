@@ -1,0 +1,10 @@
+model,condition,items,rouge_l,bertscore_f1,copy,qa_agrees_pct
+allam-2-7b,few_shot,66,0.239,0.306,0.413,47.0
+allam-2-7b,zero_shot,8,0.23,0.298,0.396,37.5
+gpt-oss-120b,few_shot,80,0.25,0.318,0.365,97.5
+gpt-oss-120b,zero_shot,79,0.253,0.294,0.376,97.5
+gpt-oss-20b,few_shot,72,0.261,0.309,0.413,93.1
+gpt-oss-20b,zero_shot,79,0.237,0.327,0.393,96.2
+qwen3.8-27b,few_shot,80,0.273,0.337,0.435,98.8
+qwen3.8-27b,zero_shot,80,0.265,0.317,0.428,97.5
+gold (RACE),-,72,0.278,0.318,0.378,81.9

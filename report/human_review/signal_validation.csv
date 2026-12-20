@@ -1,0 +1,13 @@
+signal,human_score,spearman,ci_low,ci_high,verdict_prereg_rule
+rouge_l,composite,0.02,-0.33,0.35,descriptive only
+rouge_l,answerability,0.07,-0.47,0.52,descriptive only
+bertscore,composite,0.01,-0.31,0.37,descriptive only
+bertscore,answerability,-0.06,-0.45,0.36,descriptive only
+copy,composite,0.20,-0.12,0.47,descriptive only
+copy,answerability,0.25,-0.08,0.52,descriptive only
+qa_correct,composite,0.58,0.37,0.75,clears rule
+qa_correct,answerability,0.70,0.50,0.83,clears rule
+judge_answerability,composite,0.63,0.41,0.76,clears rule
+judge_answerability,answerability,0.86,0.63,0.96,clears rule
+judge_composite,composite,0.52,0.23,0.74,clears rule
+judge_composite,answerability,0.71,0.35,0.89,clears rule

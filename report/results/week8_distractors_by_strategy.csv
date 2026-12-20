@@ -1,0 +1,6 @@
+strategy,sets,collision_pct,closed_book_acc_pct,format_cue_pct,plausibility_1_3
+plain,36,6,58,3,1.66
+near_miss,36,8,53,3,1.72
+misconception,36,8,72,17,1.65
+wrong_unit,36,3,56,6,1.61
+gold,12,8,58,0,1.69

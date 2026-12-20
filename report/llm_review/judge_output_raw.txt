@@ -1,0 +1,84 @@
+[week9_judge] gpt-oss-120b high8782.txt|openai/gpt-oss-120b|fwd|16
+[week9_judge] gpt-oss-20b high8782.txt|openai/gpt-oss-20b|fwd|16
+[week9_judge] qwen3.8-27b high8782.txt|qwen/qwen3.8-27b|fwd|16
+[week9_judge] gpt-oss-120b high8782.txt|openai/gpt-oss-120b|rev|16
+[week9_judge] gpt-oss-20b high8782.txt|openai/gpt-oss-20b|rev|16
+[week9_judge] qwen3.8-27b high8782.txt|qwen/qwen3.8-27b|rev|16
+[week9_judge] gpt-oss-120b high8711.txt|openai/gpt-oss-120b|fwd|18
+[week9_judge] gpt-oss-20b high8711.txt|openai/gpt-oss-20b|fwd|18
+[week9_judge] qwen3.8-27b high8711.txt|qwen/qwen3.8-27b|fwd|18
+[week9_judge] gpt-oss-120b high8711.txt|openai/gpt-oss-120b|rev|18
+[week9_judge] gpt-oss-20b high8711.txt|openai/gpt-oss-20b|rev|18
+[week9_judge] qwen3.8-27b high8711.txt|qwen/qwen3.8-27b|rev|18
+[week9_judge] gpt-oss-120b high12689.txt|openai/gpt-oss-120b|fwd|16
+[week9_judge] gpt-oss-20b high12689.txt|openai/gpt-oss-20b|fwd|16
+[week9_judge] qwen3.8-27b high12689.txt|qwen/qwen3.8-27b|fwd|16
+[week9_judge] gpt-oss-120b high12689.txt|openai/gpt-oss-120b|rev|16
+[week9_judge] gpt-oss-20b high12689.txt|openai/gpt-oss-20b|rev|16
+[week9_judge] qwen3.8-27b high12689.txt|qwen/qwen3.8-27b|rev|16
+[week9_judge] gpt-oss-120b high13103.txt|openai/gpt-oss-120b|fwd|16
+[week9_judge] gpt-oss-20b high13103.txt|openai/gpt-oss-20b|fwd|16
+[week9_judge] qwen3.8-27b high13103.txt|qwen/qwen3.8-27b|fwd|16
+[week9_judge] gpt-oss-120b high13103.txt|openai/gpt-oss-120b|rev|16
+[week9_judge] gpt-oss-20b high13103.txt|openai/gpt-oss-20b|rev|16
+[week9_judge] qwen3.8-27b high13103.txt|qwen/qwen3.8-27b|rev|16
+[week9_judge] gpt-oss-120b high3977.txt|openai/gpt-oss-120b|fwd|17
+[week9_judge] gpt-oss-20b high3977.txt|openai/gpt-oss-20b|fwd|17
+[week9_judge] qwen3.8-27b high3977.txt|qwen/qwen3.8-27b|fwd|17
+[week9_judge] gpt-oss-120b high3977.txt|openai/gpt-oss-120b|rev|17
+[week9_judge] gpt-oss-20b high3977.txt|openai/gpt-oss-20b|rev|17
+[week9_judge] qwen3.8-27b high3977.txt|qwen/qwen3.8-27b|rev|17
+[week9_judge] gpt-oss-120b high8267.txt|openai/gpt-oss-120b|fwd|17
+[week9_judge] gpt-oss-20b high8267.txt|openai/gpt-oss-20b|fwd|17
+[week9_judge] qwen3.8-27b high8267.txt|qwen/qwen3.8-27b|fwd|17
+[week9_judge] gpt-oss-120b high8267.txt|openai/gpt-oss-120b|rev|17
+[week9_judge] gpt-oss-20b high8267.txt|openai/gpt-oss-20b|rev|17
+[week9_judge] qwen3.8-27b high8267.txt|qwen/qwen3.8-27b|rev|17
+[week9_judge] gpt-oss-120b high14425.txt|openai/gpt-oss-120b|fwd|15
+[week9_judge] gpt-oss-20b high14425.txt|openai/gpt-oss-20b|fwd|15
+[week9_judge] qwen3.8-27b high14425.txt|qwen/qwen3.8-27b|fwd|15
+[week9_judge] gpt-oss-120b high14425.txt|openai/gpt-oss-120b|rev|15
+[week9_judge] gpt-oss-20b high14425.txt|openai/gpt-oss-20b|rev|15
+[week9_judge] qwen3.8-27b high14425.txt|qwen/qwen3.8-27b|rev|15
+[week9_judge] gpt-oss-120b high11122.txt|openai/gpt-oss-120b|fwd|18
+[week9_judge] gpt-oss-20b high11122.txt|openai/gpt-oss-20b|fwd|18
+[week9_judge] qwen3.8-27b high11122.txt|qwen/qwen3.8-27b|fwd|18
+[week9_judge] gpt-oss-120b high11122.txt|openai/gpt-oss-120b|rev|18
+[week9_judge] gpt-oss-20b high11122.txt|openai/gpt-oss-20b|rev|18
+[week9_judge] qwen3.8-27b high11122.txt|qwen/qwen3.8-27b|rev|18
+[week9_judge] gpt-oss-120b high19859.txt|openai/gpt-oss-120b|fwd|17
+[week9_judge] gpt-oss-20b high19859.txt|openai/gpt-oss-20b|fwd|17
+[week9_judge] qwen3.8-27b high19859.txt|qwen/qwen3.8-27b|fwd|17
+[week9_judge] gpt-oss-120b high19859.txt|openai/gpt-oss-120b|rev|17
+[week9_judge] gpt-oss-20b high19859.txt|openai/gpt-oss-20b|rev|17
+[week9_judge] qwen3.8-27b high19859.txt|qwen/qwen3.8-27b|rev|17
+[week9_judge] gpt-oss-120b high20087.txt|openai/gpt-oss-120b|fwd|17
+[week9_judge] gpt-oss-20b high20087.txt|openai/gpt-oss-20b|fwd|17
+[week9_judge] qwen3.8-27b high20087.txt|qwen/qwen3.8-27b|fwd|17
+[week9_judge] gpt-oss-120b high20087.txt|openai/gpt-oss-120b|rev|17
+[week9_judge] gpt-oss-20b high20087.txt|openai/gpt-oss-20b|rev|17
+[week9_judge] qwen3.8-27b high20087.txt|qwen/qwen3.8-27b|rev|17
+1002/1002 judge ratings usable (167 items x 3 judges x 2 orders); 147550 tokens
+
+Position bias (options in original vs reversed order):
+| judge | mean composite fwd | rev | mean abs change | items changed | answerability key-shown-at A / D |
+|---|---:|---:|---:|---:|---:|
+| gpt-oss-120b | 2.97 | 2.96 | 0.02 | 5% | 2.83 / 2.77 |
+| gpt-oss-20b | 2.99 | 2.99 | 0.00 | 0% | 2.94 / 2.94 |
+| qwen3.8-27b | 2.90 | 2.92 | 0.03 | 7% | 2.66 / 2.60 |
+
+Self-preference: judge's leniency on its own items vs other generators' items, relative to the other two judges
+(positive = judge scores its own model's items higher than the other judges do, beyond how it treats other generators)
+  gpt-oss-120b   -0.008  95% CI [-0.023, +0.008]  (own n=42)
+  gpt-oss-20b    +0.031  95% CI [+0.003, +0.065]  (own n=42)
+  qwen3.8-27b    +0.028  95% CI [+0.005, +0.056]  (own n=43)
+
+Verbosity: Spearman(judge composite, item length in words), then composite after removing the linear length trend
+  gpt-oss-120b   rho(length) +0.04   slope +0.001/word   rank corr raw vs length-controlled 0.50
+  gpt-oss-20b    rho(length) +0.10   slope +0.000/word   rank corr raw vs length-controlled 0.19
+  qwen3.8-27b    rho(length) +0.07   slope +0.001/word   rank corr raw vs length-controlled 0.72
+
+Judge agreement (Spearman of per-item composite) and agreement with the structural round-trip check:
+  gpt-oss-120b vs gpt-oss-20b: 0.37
+  gpt-oss-120b vs qwen3.8-27b: 0.36
+  gpt-oss-20b vs qwen3.8-27b: 0.24
