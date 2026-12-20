@@ -11,6 +11,8 @@ Does the way we prompt an LLM change how well its generated multiple-choice ques
 | [llm_review/](llm_review/) | LLM-as-judge, structural checks, LLM classifiers and verifiers, bias probes |
 | [figures/](figures/) | 14 PNG figures (index below) |
 
+Reference list (numbered as in the CS 180 syllabus): [../README.md#references](../README.md#references).
+
 Rebuild tables and figures: `python report/build_report.py` (needs the cached `runs/` folder; see `key_details/reproducibility.md`).
 
 ## The five findings that matter
